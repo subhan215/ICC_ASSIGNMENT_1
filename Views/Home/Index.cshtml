@@ -1,0 +1,140 @@
+﻿@{
+    ViewData["Title"] = "Introduction";
+}
+
+<div class="hero-section text-center py-5 mb-5">
+    <div class="container">
+        <h1 class="display-4 fw-bold mb-4">Serverless Traffic Accident Detection System</h1>
+        <p class="lead mb-4">
+            Leveraging AI and Microsoft Azure to enable real-time traffic accident detection, reporting, and visualization for smarter, safer roads.
+        </p>
+        <div class="d-flex justify-content-center gap-3">
+            <a href="#project-overview" class="btn btn-light btn-lg">Learn More</a>
+            <a href="#timeline" class="btn btn-outline-light btn-lg">View Timeline</a>
+        </div>
+    </div>
+</div>
+
+<div class="container">
+    <div class="row g-4 mb-5" id="project-overview">
+        <div class="col-lg-7">
+            <div class="card h-100">
+                <div class="card-body">
+                    <h2 class="section-title">Project Overview</h2>
+                    <p class="card-text">
+                        Road traffic accidents remain a major public safety issue worldwide, resulting in significant fatalities and economic losses.
+                        This project proposes a <strong>Serverless Traffic Accident Detection System</strong> that integrates deep learning model with 
+                        Microsoft Azure’s serverless and data visualization services. The system processes real-time video input to detect accidents, 
+                        stores relevant event data in the cloud, and visualizes key statistics and trends through embedded Power BI dashboards.
+                    </p>
+
+                    <h4 class="mt-4 mb-3">Key Objectives</h4>
+                    <div class="objectives-grid">
+                        <div class="objective-item">
+                            <i class="bi bi-brain text-primary fs-3"></i>
+                            <h6 class="mt-2">AI Model Development</h6>
+                            <p>Train CNN/RNN-based model on Kaggle accident dataset using Google Colab for accurate detection.</p>
+                        </div>
+                        <div class="objective-item">
+                            <i class="bi bi-cloud-arrow-up text-primary fs-3"></i>
+                            <h6 class="mt-2">Serverless Deployment</h6>
+                            <p>Deploy the trained model to Azure Functions with HTTP triggers for real-time, scalable inference.</p>
+                        </div>
+                        <div class="objective-item">
+                            <i class="bi bi-database-check text-primary fs-3"></i>
+                            <h6 class="mt-2">Cloud Storage</h6>
+                            <p>Store detection logs and metadata in Azure SQL Database or Cosmos DB for structured data access.</p>
+                        </div>
+                        <div class="objective-item">
+                            <i class="bi bi-graph-up text-primary fs-3"></i>
+                            <h6 class="mt-2">Visualization & Analytics</h6>
+                            <p>Use Power BI Embedded dashboards to visualize accident trends, severity, and temporal patterns.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-5">
+            <div class="card team-card mb-4">
+                <div class="card-body">
+                    <h2 class="section-title">Group Details</h2>
+                    <div class="team-info">
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="bi bi-people-fill text-primary fs-4 me-2"></i>
+                            <h5 class="mb-0">Group Code: L</h5>
+                        </div>
+                        <div class="team-leader mb-3">
+                            <h6 class="text-primary mb-2">Team Leader</h6>
+                            <div class="d-flex align-items-center">
+                                <i class="bi bi-person-badge fs-5 me-2"></i>
+                                <span>22K-4316 (Subhan Rangila)</span>
+                            </div>
+                        </div>
+                        <div class="team-members">
+                            <h6 class="text-primary mb-2">Team Members</h6>
+                            <div class="member-grid">
+                                <span class="member-item">22K-4232</span>
+                                <span class="member-item">22K-4369</span>
+                                <span class="member-item">22K-5078</span>
+                                <span class="member-item">22K-4400</span>
+                                <span class="member-item">21K-4692</span>
+                                <span class="member-item">22K-5141</span>
+                                 <span class="member-item">22K-4411</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="card">
+                <img src="/images/project.png" class="card-img-top" alt="Project Illustration">
+                <div class="card-body">
+                    <h5 class="card-title">Project Visualization</h5>
+                    <p class="card-text text-muted">Illustration of the end-to-end accident detection and visualization workflow using Azure services.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row mb-5" id="timeline">
+        <div class="col-12">
+            <div class="card">
+                <div class="card-body">
+                    <h2 class="section-title">Project Timeline</h2>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-badge bg-primary">
+                                <i class="bi bi-1-circle"></i>
+                            </div>
+                            <div class="timeline-content">
+                                <h5>Research & Planning</h5>
+                                <p>Gather dataset, define architecture, and select Azure components (Functions, SQL, Power BI).</p>
+                                <small class="text-muted">Week 1–2</small>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-badge bg-primary">
+                                <i class="bi bi-2-circle"></i>
+                            </div>
+                            <div class="timeline-content">
+                                <h5>Development Phase</h5>
+                                <p>Train deep learning model, implement Azure Function inference, and configure cloud database.</p>
+                                <small class="text-muted">Week 3–6</small>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-badge bg-primary">
+                                <i class="bi bi-3-circle"></i>
+                            </div>
+                            <div class="timeline-content">
+                                <h5>Integration & Testing</h5>
+                                <p>Integrate Power BI dashboards, test real-time performance, and deploy frontend on Azure Static Web Apps.</p>
+                                <small class="text-muted">Week 7–8</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

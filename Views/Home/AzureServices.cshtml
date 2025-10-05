@@ -1,0 +1,229 @@
+@{
+    ViewData["Title"] = "Azure Services";
+}
+
+<div class="container py-5">
+    <div class="row mb-5">
+        <div class="col-lg-8 mx-auto text-center">
+            <h1 class="section-title display-4">Azure Cloud Services</h1>
+            <p class="lead text-muted">
+                Our system leverages Microsoft Azure’s cloud ecosystem to deliver scalable, cost-efficient,
+                and real-time accident detection through serverless computing, managed databases, and advanced analytics.
+            </p>
+        </div>
+    </div>
+
+    <div class="row g-4 mb-5">
+        <div class="col-md-6">
+            <div class="azure-service-card card h-100">
+                <div class="card-body p-4">
+                    <div class="service-icon azure-app">
+                        <i class="bi bi-window-desktop"></i>
+                    </div>
+                    <h3 class="card-title h4 mt-4">Azure Static Web Apps</h3>
+                    <p class="card-text">
+                        Hosts our frontend React/Angular web application and integrates directly with APIs and Power BI dashboards:
+                    </p>
+                    <ul class="feature-list">
+                        <li>Global content distribution via CDN</li>
+                        <li>Built-in CI/CD from GitHub or Azure DevOps</li>
+                        <li>Seamless API integration with Azure Functions</li>
+                        <li>Free SSL certificates and authentication support</li>
+                    </ul>
+                    <div class="service-footer mt-4">
+                        <span class="badge bg-primary">Web Hosting</span>
+                        <span class="badge bg-info">CI/CD</span>
+                        <span class="badge bg-success">Secure Access</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="azure-service-card card h-100">
+                <div class="card-body p-4">
+                    <div class="service-icon azure-function">
+                        <i class="bi bi-lightning"></i>
+                    </div>
+                    <h3 class="card-title h4 mt-4">Azure Functions</h3>
+                    <p class="card-text">
+                        A serverless execution environment running our trained deep learning model for real-time inference:
+                    </p>
+                    <ul class="feature-list">
+                        <li>Event-driven execution with HTTP triggers</li>
+                        <li>Automatic scaling for fluctuating video input loads</li>
+                        <li>Pay-per-use pricing for cost efficiency</li>
+                        <li>Integrated with Azure Storage and databases</li>
+                    </ul>
+                    <div class="service-footer mt-4">
+                        <span class="badge bg-primary">Serverless</span>
+                        <span class="badge bg-info">AI Inference</span>
+                        <span class="badge bg-success">Auto-scaling</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="azure-service-card card h-100">
+                <div class="card-body p-4">
+                    <div class="service-icon azure-sql">
+                        <i class="bi bi-database"></i>
+                    </div>
+                    <h3 class="card-title h4 mt-4">Azure SQL Database / Cosmos DB</h3>
+                    <p class="card-text">
+                        Stores structured accident logs including timestamps, severity, and confidence scores:
+                    </p>
+                    <ul class="feature-list">
+                        <li>Fully managed relational and NoSQL database options</li>
+                        <li>Automatic backups and global replication</li>
+                        <li>High availability with built-in security</li>
+                        <li>Seamless Power BI integration for analytics</li>
+                    </ul>
+                    <div class="service-footer mt-4">
+                        <span class="badge bg-primary">Data Storage</span>
+                        <span class="badge bg-info">High Availability</span>
+                        <span class="badge bg-success">Scalable</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="azure-service-card card h-100">
+                <div class="card-body p-4">
+                    <div class="service-icon azure-powerbi">
+                        <i class="bi bi-bar-chart"></i>
+                    </div>
+                    <h3 class="card-title h4 mt-4">Power BI Embedded</h3>
+                    <p class="card-text">
+                        Provides rich visual analytics integrated within the web application for traffic trend insights:
+                    </p>
+                    <ul class="feature-list">
+                        <li>Real-time dashboard updates from Azure databases</li>
+                        <li>Customizable reports and visualizations</li>
+                        <li>Embedded analytics within React/Angular frontend</li>
+                        <li>Secure access and data governance</li>
+                    </ul>
+                    <div class="service-footer mt-4">
+                        <span class="badge bg-primary">Analytics</span>
+                        <span class="badge bg-info">Visualization</span>
+                        <span class="badge bg-success">Real-time Insights</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row g-4 mb-5">
+        <div class="col-md-6">
+            <div class="azure-service-card card h-100">
+                <div class="card-body p-4">
+                    <div class="service-icon azure-blob">
+                        <i class="bi bi-cloud-arrow-up"></i>
+                    </div>
+                    <h3 class="card-title h4 mt-4">Azure Blob Storage</h3>
+                    <p class="card-text">
+                        Used for storing video frames and input data for model inference:
+                    </p>
+                    <ul class="feature-list">
+                        <li>Durable, cost-effective object storage</li>
+                        <li>Secure access through Azure Functions</li>
+                        <li>Supports batch uploads from IoT or edge devices</li>
+                        <li>Scalable storage for large dataset</li>
+                    </ul>
+                    <div class="service-footer mt-4">
+                        <span class="badge bg-primary">Object Storage</span>
+                        <span class="badge bg-info">Scalable</span>
+                        <span class="badge bg-success">Secure</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="azure-service-card card h-100">
+                <div class="card-body p-4">
+                    <div class="service-icon azure-devops">
+                        <i class="bi bi-git"></i>
+                    </div>
+                    <h3 class="card-title h4 mt-4">Azure DevOps & GitHub Actions</h3>
+                    <p class="card-text">
+                        Ensures continuous integration and deployment across all system layers:
+                    </p>
+                    <ul class="feature-list">
+                        <li>Automated CI/CD pipelines</li>
+                        <li>Version control and code management</li>
+                        <li>Integrated testing and monitoring workflows</li>
+                        <li>Streamlined Azure deployment process</li>
+                    </ul>
+                    <div class="service-footer mt-4">
+                        <span class="badge bg-primary">CI/CD</span>
+                        <span class="badge bg-info">Automation</span>
+                        <span class="badge bg-success">Monitoring</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-12">
+            <div class="card bg-light border-0">
+                <div class="card-body p-4">
+                    <h3 class="section-title text-center mb-4">Integration Overview</h3>
+                    <div class="integration-diagram">
+                        <div class="text-center mb-4">
+                            <div class="step-flow">
+                                <div class="step">
+                                    <div class="step-icon">
+                                        <i class="bi bi-camera-video"></i>
+                                    </div>
+                                    <div class="step-label">Video Input</div>
+                                </div>
+                                <div class="step-arrow">→</div>
+                                <div class="step">
+                                    <div class="step-icon">
+                                        <i class="bi bi-lightning"></i>
+                                    </div>
+                                    <div class="step-label">Azure Functions</div>
+                                </div>
+                                <div class="step-arrow">→</div>
+                                <div class="step">
+                                    <div class="step-icon">
+                                        <i class="bi bi-database"></i>
+                                    </div>
+                                    <div class="step-label">Azure SQL / Cosmos DB</div>
+                                </div>
+                                <div class="step-arrow">→</div>
+                                <div class="step">
+                                    <div class="step-icon">
+                                        <i class="bi bi-bar-chart"></i>
+                                    </div>
+                                    <div class="step-label">Power BI Embedded</div>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-center text-muted">
+                            Azure Functions process incoming video frames and detect accidents. Results are stored in Azure SQL or Cosmos DB,
+                            visualized through Power BI, and presented via the frontend hosted on Azure Static Web Apps.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<section class="why-azure-section mt-5 mb-5">
+    <div class="card border-0 shadow-sm p-4">
+        <h3 class="section-title mb-3">Why Azure?</h3>
+        <p class="text-muted mb-0">
+            Microsoft Azure provides a unified, serverless, and scalable platform for AI-driven applications. 
+            Its comprehensive ecosystem, spanning compute, storage, analytics, and deployment, enables our 
+            system to deliver real-time accident detection, visualization, and actionable insights 
+            without the complexity of managing infrastructure.
+        </p>
+    </div>
+</section>
+

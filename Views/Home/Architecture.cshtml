@@ -1,0 +1,176 @@
+@{
+    ViewData["Title"] = "Architecture";
+}
+
+<div class="container py-5">
+    <div class="row mb-5">
+        <div class="col-lg-8 mx-auto text-center">
+            <h1 class="section-title display-4 text-center">System Architecture</h1>
+            <p class="lead text-muted">
+                The Serverless Traffic Accident Detection System integrates five key layers that work together to enable 
+                automated accident detection, cloud-based storage, real-time visualization, and seamless accessibility.
+            </p>
+        </div>
+    </div>
+
+    <div class="architecture-showcase mb-5">
+        <div class="row g-4">
+            <div class="col-lg-8">
+                <div class="card h-80">
+                    <div class="card-body p-0">
+                        <div class="position-relative">
+                            <img src="/images/architecture.png" class="img-fluid w-80 architecture-image" alt="Architecture Diagram">
+                            <div class="architecture-overlay"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4">
+                <div class="card h-80 border-0 bg-gradient">
+                    <div class="card-body">
+                        <h3 class="section-title h4">System Layers</h3>
+                        <div class="layer-list">
+                            <div class="layer-item">
+                                <div class="layer-icon bg-primary text-white">
+                                    <i class="bi bi-database-fill"></i>
+                                </div>
+                                <div class="layer-content">
+                                    <h5>Data Source & Training</h5>
+                                    <p>Kaggle dataset processed and trained on Google Colab using CNN/RNN model for accident detection.</p>
+                                </div>
+                            </div>
+                            <div class="layer-item">
+                                <div class="layer-icon bg-info text-white">
+                                    <i class="bi bi-lightning-fill"></i>
+                                </div>
+                                <div class="layer-content">
+                                    <h5>Serverless Inference</h5>
+                                    <p>Deployed model hosted on Azure Functions with an HTTP trigger for real-time, serverless inference.</p>
+                                </div>
+                            </div>
+                            <div class="layer-item">
+                                <div class="layer-icon bg-success text-white">
+                                    <i class="bi bi-hdd-network-fill"></i>
+                                </div>
+                                <div class="layer-content">
+                                    <h5>Data Storage</h5>
+                                    <p>Detection logs stored in Azure SQL Database or Cosmos DB, containing accident type, timestamp, and confidence score.</p>
+                                </div>
+                            </div>
+                            <div class="layer-item">
+                                <div class="layer-icon bg-warning text-white">
+                                    <i class="bi bi-graph-up"></i>
+                                </div>
+                                <div class="layer-content">
+                                    <h5>Visualization</h5>
+                                    <p>Interactive Power BI dashboards display accident statistics, severity trends, and time-based insights.</p>
+                                </div>
+                            </div>
+                            <div class="layer-item">
+                                <div class="layer-icon bg-danger text-white">
+                                    <i class="bi bi-window"></i>
+                                </div>
+                                <div class="layer-content">
+                                    <h5>Frontend</h5>
+                                    <p>React or Angular web application hosted on Azure Static Web Apps, integrating live detection data and dashboards.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row g-4 mb-5">
+        <div class="col-12">
+            <h2 class="section-title text-center mb-4">Key Benefits</h2>
+        </div>
+        <div class="col-md-6 col-lg-3">
+            <div class="benefit-card card h-100">
+                <div class="card-body text-center">
+                    <div class="benefit-icon mb-3">
+                        <i class="bi bi-graph-up-arrow text-primary"></i>
+                    </div>
+                    <h4 class="card-title h5">Scalable & Cost-Efficient</h4>
+                    <p class="card-text">Serverless Azure Functions scale automatically, minimizing infrastructure management and cost.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+            <div class="benefit-card card h-100">
+                <div class="card-body text-center">
+                    <div class="benefit-icon mb-3">
+                        <i class="bi bi-lightning text-warning"></i>
+                    </div>
+                    <h4 class="card-title h5">Real-Time Detection</h4>
+                    <p class="card-text">Deep learning model enables rapid accident recognition for faster emergency response.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+            <div class="benefit-card card h-100">
+                <div class="card-body text-center">
+                    <div class="benefit-icon mb-3">
+                        <i class="bi bi-bar-chart text-success"></i>
+                    </div>
+                    <h4 class="card-title h5">Data-Driven Insights</h4>
+                    <p class="card-text">Power BI dashboards reveal accident patterns and trends to support traffic safety decisions.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+            <div class="benefit-card card h-100">
+                <div class="card-body text-center">
+                    <div class="benefit-icon mb-3">
+                        <i class="bi bi-puzzle text-info"></i>
+                    </div>
+                    <h4 class="card-title h5">Seamless Integration</h4>
+                    <p class="card-text">Unified pipeline connects AI inference, storage, and visualization in a single cloud ecosystem.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-12">
+            <div class="card bg-light border-0">
+                <div class="card-body p-4">
+                    <h3 class="section-title text-center mb-4">Technical Implementation</h3>
+                    <div class="row g-4">
+                        <div class="col-md-4">
+                            <div class="tech-item">
+                                <h5><i class="bi bi-code-square me-2"></i>Development</h5>
+                                <ul class="list-unstyled">
+                                    <li>ASP.NET Core MVC (web platform)</li>
+                                    <li>Azure Functions (serverless backend)</li>
+                                    <li>React/Angular Frontend</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="tech-item">
+                                <h5><i class="bi bi-gear me-2"></i>Infrastructure</h5>
+                                <ul class="list-unstyled">
+                                    <li>Azure Static Web Apps</li>
+                                    <li>Azure SQL Database / Cosmos DB</li>
+                                    <li>Azure Blob Storage (video/frame data)</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="tech-item">
+                                <h5><i class="bi bi-tools me-2"></i>Tools & APIs</h5>
+                                <ul class="list-unstyled">
+                                    <li>Power BI Embedded Analytics</li>
+                                    <li>Azure DevOps & GitHub Actions (CI/CD)</li>
+                                    <li>RESTful APIs for real-time communication</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

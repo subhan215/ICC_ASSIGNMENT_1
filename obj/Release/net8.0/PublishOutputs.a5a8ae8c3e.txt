@@ -1,0 +1,7 @@
+C:\Users\ABC\Downloads\MySemesterProject\bin\Release\net8.0\publish\MySemesterProject.exe
+C:\Users\ABC\Downloads\MySemesterProject\bin\Release\net8.0\publish\appsettings.Development.json
+C:\Users\ABC\Downloads\MySemesterProject\bin\Release\net8.0\publish\appsettings.json
+C:\Users\ABC\Downloads\MySemesterProject\bin\Release\net8.0\publish\MySemesterProject.dll
+C:\Users\ABC\Downloads\MySemesterProject\bin\Release\net8.0\publish\MySemesterProject.deps.json
+C:\Users\ABC\Downloads\MySemesterProject\bin\Release\net8.0\publish\MySemesterProject.runtimeconfig.json
+C:\Users\ABC\Downloads\MySemesterProject\bin\Release\net8.0\publish\MySemesterProject.pdb

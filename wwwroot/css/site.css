@@ -1,0 +1,586 @@
+:root {
+    --primary-color: #2563eb;
+    --secondary-color: #3b82f6;
+    --accent-color: #60a5fa;
+    --text-color: #1f2937;
+    --background-light: #f8fafc;
+}
+
+/* Base HTML and Body */
+html {
+    font-size: 16px;
+    position: relative;
+    min-height: 100%;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--text-color);
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header and Navigation */
+.header-area {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
+}
+
+.navbar {
+    padding: 1rem 0;
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+.brand-text {
+    background: linear-gradient(to right, #fff, rgba(255, 255, 255, 0.8));
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.nav-link {
+    font-weight: 500;
+    padding: 0.5rem 1rem;
+    margin: 0 0.25rem;
+    color: rgba(255, 255, 255, 0.9) !important;
+    transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #fff !important;
+    transform: translateY(-2px);
+}
+
+/* Main Content */
+.main-content {
+    flex: 1;
+    padding: 2rem 0;
+    background-color: var(--background-light);
+}
+
+/* Cards and Sections */
+.card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+}
+
+.section-title {
+    color: var(--primary-color);
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+    position: relative;
+    padding-bottom: 0.5rem;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 50px;
+    height: 3px;
+    background: var(--accent-color);
+    border-radius: 2px;
+}
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    color: white;
+    position: relative;
+    overflow: hidden;
+    padding: 5rem 0;
+    margin-top: -2rem;
+}
+
+.hero-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('data:image/svg+xml,<svg width="20" height="20" xmlns="http://www.w3.org/2000/svg"><rect width="20" height="20" fill="none"/><circle cx="3" cy="3" r="1" fill="rgba(255,255,255,0.1)"/></svg>');
+    opacity: 0.3;
+}
+
+/* Objectives Grid */
+.objectives-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.objective-item {
+    text-align: center;
+    padding: 1.5rem;
+    background: var(--background-light);
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+.objective-item:hover {
+    transform: translateY(-5px);
+}
+
+/* Team Card */
+.team-card {
+    background: linear-gradient(135deg, #fff 0%, var(--background-light) 100%);
+}
+
+.team-info {
+    padding: 1rem 0;
+}
+
+.member-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    gap: 0.5rem;
+}
+
+.member-item {
+    background: var(--background-light);
+    padding: 0.5rem;
+    border-radius: 5px;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+/* Timeline */
+.timeline {
+    position: relative;
+    padding: 2rem 0;
+}
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: var(--accent-color);
+    opacity: 0.3;
+}
+
+.timeline-item {
+    position: relative;
+    padding-left: 3rem;
+    margin-bottom: 2rem;
+}
+
+.timeline-badge {
+    position: absolute;
+    left: -0.5rem;
+    width: 2rem;
+    height: 2rem;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+.timeline-content {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+/* Architecture Page */
+.architecture-showcase {
+    position: relative;
+}
+
+.architecture-image {
+    border-radius: 12px;
+    transition: transform 0.3s ease;
+    width: 90%;               /* reduce image width */
+    max-width: 570px;         /* limit size on large screens */
+    display: block;
+    margin: 0 auto;           /* center the image */
+}
+
+
+.architecture-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(37, 99, 235, 0.1), rgba(59, 130, 246, 0.1));
+    border-radius: 12px;
+    pointer-events: none;
+}
+
+.layer-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.layer-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: 1rem;
+    background: rgba(255, 255, 255, 0.8);
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+.layer-item:hover {
+    transform: translateX(5px);
+}
+
+.layer-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+    flex-shrink: 0;
+}
+
+.layer-content h5 {
+    margin: 0 0 0.5rem;
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.layer-content p {
+    margin: 0;
+    font-size: clamp(0.85rem, 1.5vw, 0.95rem);
+}
+
+/* Azure Services */
+.azure-service-card {
+    border: none;
+    border-radius: 15px;
+    transition: all 0.3s ease;
+    background: #fff;
+}
+
+.azure-service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.service-icon {
+    width: 64px;
+    height: 64px;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    color: white;
+}
+
+.azure-app {
+    background: linear-gradient(135deg, #0078d4, #0099f7);
+}
+
+.azure-function {
+    background: linear-gradient(135deg, #7b2cbf, #9d4edd);
+}
+
+.azure-sql {
+    background: linear-gradient(135deg, #2ea44f, #4ade80);
+}
+
+.azure-powerbi {
+    background: linear-gradient(135deg, #f59e0b, #fbbf24);
+}
+
+.feature-list {
+    list-style: none;
+    padding: 0;
+    margin: 1rem 0;
+}
+
+.feature-list li {
+    padding-left: 1.5rem;
+    margin-bottom: 0.5rem;
+    position: relative;
+    font-size: clamp(0.85rem, 1.5vw, 0.95rem);
+}
+
+.feature-list li::before {
+    content: "✓";
+    color: var(--primary-color);
+    position: absolute;
+    left: 0;
+    font-weight: bold;
+}
+
+.service-footer {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+/* Integration Flow */
+.integration-diagram {
+    padding: 2rem 0;
+}
+
+.step-flow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.step {
+    text-align: center;
+}
+
+.step-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    background: var(--primary-color);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    margin: 0 auto 0.5rem;
+}
+
+.step-label {
+    font-size: clamp(0.8rem, 1.5vw, 0.9rem);
+    font-weight: 500;
+}
+
+.step-arrow {
+    color: var(--primary-color);
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+@media (max-width: 768px) {
+    .step-flow {
+        flex-direction: column;
+    }
+    .step-arrow {
+        transform: rotate(90deg);
+    }
+}
+
+/* Buttons */
+.btn {
+    padding: 0.75rem 1.5rem;
+    font-weight: 500;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.btn-lg {
+    padding: 1rem 2rem;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+
+
+/* Why Azure Section */
+.why-azure-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.why-azure-section .card {
+    max-width: 900px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.why-azure-section .section-title {
+    color: var(--primary-color);
+    font-weight: 600;
+    position: relative;
+    padding-bottom: 0.5rem;
+}
+
+.why-azure-section .section-title::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 60px;
+    height: 3px;
+    background: var(--accent-color);
+    border-radius: 2px;
+}
+
+/* -------------------------------------------------
+   GLOBAL RESPONSIVE OPTIMIZATIONS
+---------------------------------------------------*/
+
+/* Limit container width and ensure good spacing */
+.container {
+    max-width: 1200px;
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+/* Typography adjustments for all screens */
+h1, .display-4 {
+    font-size: clamp(1.5rem, 3.5vw, 2.2rem);
+}
+
+h2, .section-title {
+    font-size: clamp(1.2rem, 2.5vw, 1.8rem);
+}
+
+h3, .card-title {
+    font-size: clamp(1.1rem, 2vw, 1.5rem);
+}
+
+h4, h5, h6 {
+    font-size: clamp(0.95rem, 1.5vw, 1.2rem);
+}
+
+p, .lead {
+    font-size: clamp(0.9rem, 1.8vw, 1rem);
+}
+
+/* Hero Section */
+.hero-section {
+    text-align: center;
+    padding: clamp(3rem, 6vw, 6rem) 1rem;
+}
+
+.hero-section .btn {
+    margin-top: 1rem;
+}
+
+/* Architecture Image Responsiveness */
+.architecture-image {
+    width: clamp(300px, 90%, 800px);
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+/* Layer List Adjustments */
+@media (max-width: 992px) {
+    .layer-list {
+        gap: 1rem;
+    }
+
+    .layer-item {
+        flex-direction: row;
+        align-items: center;
+        text-align: left;
+        padding: 0.75rem;
+    }
+
+    .layer-content p {
+        font-size: 0.85rem;
+    }
+}
+
+/* Timeline Adjustments */
+@media (max-width: 768px) {
+    .timeline::before {
+        left: 1rem;
+    }
+
+    .timeline-item {
+        padding-left: 3rem;
+    }
+
+    .timeline-content {
+        font-size: 0.9rem;
+    }
+}
+
+/* Azure Service Cards */
+.azure-service-card {
+    margin-bottom: 1rem;
+}
+
+@media (max-width: 768px) {
+    .azure-service-card {
+        margin-bottom: 1.5rem;
+    }
+
+    .service-icon {
+        width: 56px;
+        height: 56px;
+        font-size: 1.75rem;
+    }
+}
+
+
+
+@media (max-width: 768px) {
+    .why-azure-section .card {
+        padding: 1.5rem;
+    }
+
+    .why-azure-section p {
+        font-size: 0.95rem;
+    }
+}
+
+/* Footer Responsiveness */
+footer {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    color: white;
+    text-align: center;
+    padding: 1.2rem 0;
+    font-size: clamp(0.75rem, 1.5vw, 0.85rem);
+    margin-top: auto;
+}
+
+/* Buttons */
+.btn {
+    font-size: clamp(0.9rem, 2vw, 1rem);
+}
+
+/* Improve spacing on smaller screens */
+@media (max-width: 576px) {
+    .card-body, .tech-item, .benefit-card {
+        padding: 1rem !important;
+    }
+
+    .objectives-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    .member-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
